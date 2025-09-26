@@ -1,0 +1,16 @@
+{
+  "name": "wendy-book-extractor-dev1",
+  "version": "1.0.0",
+  "description": "Extract .docx files from zip archives to Documents/BOOKS",
+  "main": "index.js",
+  "type": "module",
+  "scripts": {
+    "clear": "node scripts/admin/clear.js"
+  },
+  "dependencies": {
+    "adm-zip": "^0.5.16",
+    "dotenv": "^16.4.7",
+    "node-hide-console-window": "^2.2.0",
+    "winston": "^3.10.0"
+  }
+}
