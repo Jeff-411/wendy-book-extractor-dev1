@@ -1,14 +1,12 @@
+# Use _dev/ to:
+# - persist short-term storage across branches
+# - optional: block Copilot access in copilot-instructions.md
 _dev/
-node_modules/
 
-# Ignore test folders but keep their usage docs
-z_BOOKS/
-!z_BOOKS/_usage.md
-z_ZIPS/
-!z_ZIPS/_usage.md
+# Ignore logs (everywhere)
+*.log
 
-# Ignore logs (anywhere)
-combined.log
-error.log
-
+# Ignore notes (everywhere)
 *.text
+
+node_modules/
