@@ -4,9 +4,7 @@
   "description": "Extract .docx files from zip archives to Documents/BOOKS",
   "main": "index.js",
   "type": "module",
-  "scripts": {
-    "clear": "node scripts/admin/clear.js"
-  },
+  "scripts": {},
   "dependencies": {
     "adm-zip": "^0.5.16",
     "dotenv": "^16.4.7",
