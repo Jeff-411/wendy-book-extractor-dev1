@@ -4,7 +4,10 @@
   "description": "Extract .docx files from zip archives to Documents/BOOKS",
   "main": "index.js",
   "type": "module",
-  "scripts": {},
+  "scripts": {
+    "setup": "powershell -ExecutionPolicy Bypass -File ./scripts/admin/set-output-folder.ps1",
+    "setup:custom": "powershell -ExecutionPolicy Bypass -File ./scripts/admin/set-output-folder.ps1 -CustomPath"
+  },
   "dependencies": {
     "adm-zip": "^0.5.16",
     "dotenv": "^16.4.7",

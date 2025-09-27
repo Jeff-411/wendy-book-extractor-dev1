@@ -3,6 +3,9 @@
 # - optional: block Copilot access in copilot-instructions.md
 _dev/
 
+# Ignore environment file
+.env
+
 # Ignore logs (everywhere)
 *.log
 

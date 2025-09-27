@@ -42,4 +42,3 @@ IF %ERRORLEVEL% EQU 0 (
 ) ELSE (
   echo Registration failed. Error code: %ERRORLEVEL%
 )
-pause
